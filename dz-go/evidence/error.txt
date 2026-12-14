@@ -1,0 +1,3 @@
+$ asset-index missing
+Ошибка: lstat missing: no such file or directory
+Код выхода: 1

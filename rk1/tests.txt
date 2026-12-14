@@ -1,0 +1,11 @@
+test_cyrillic_a_does_not_match_latin_a (test_main.QueryTests.test_cyrillic_a_does_not_match_latin_a) ... ok
+test_d1_filters_suffix_and_keeps_primary_table (test_main.QueryTests.test_d1_filters_suffix_and_keeps_primary_table) ... ok
+test_d1_is_case_insensitive (test_main.QueryTests.test_d1_is_case_insensitive) ... ok
+test_d2_average_sorting_and_empty_table (test_main.QueryTests.test_d2_average_sorting_and_empty_table) ... ok
+test_d3_same_row_can_belong_to_two_tables (test_main.QueryTests.test_d3_same_row_can_belong_to_two_tables) ... ok
+test_links_reference_existing_keys (test_main.QueryTests.test_links_reference_existing_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

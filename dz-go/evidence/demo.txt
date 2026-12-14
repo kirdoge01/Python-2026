@@ -1,0 +1,49 @@
+$ asset-index example
+Файлов: 5; всего: 76 Б
+.json: 2 файл(ов), 30 Б
+.meta: 2 файл(ов), 32 Б
+.txt: 1 файл(ов), 14 Б
+
+$ asset-index -json example
+{
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 14
+    },
+    {
+      "path": "audio/ambient.meta",
+      "bytes": 15
+    },
+    {
+      "path": "scenes/hall.json",
+      "bytes": 14
+    },
+    {
+      "path": "scenes/office.json",
+      "bytes": 16
+    },
+    {
+      "path": "textures/hero.meta",
+      "bytes": 17
+    }
+  ],
+  "groups": [
+    {
+      "extension": ".json",
+      "count": 2,
+      "bytes": 30
+    },
+    {
+      "extension": ".meta",
+      "count": 2,
+      "bytes": 32
+    },
+    {
+      "extension": ".txt",
+      "count": 1,
+      "bytes": 14
+    }
+  ],
+  "total_bytes": 76
+}

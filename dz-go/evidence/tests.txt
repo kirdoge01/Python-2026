@@ -1,0 +1,12 @@
+go version go1.23.12 linux/amd64
+=== RUN   TestScanGroupsAndSorts
+--- PASS: TestScanGroupsAndSorts (0.00s)
+=== RUN   TestScanSkipsSymlink
+--- PASS: TestScanSkipsSymlink (0.00s)
+=== RUN   TestRunEmptyJSON
+--- PASS: TestRunEmptyJSON (0.00s)
+=== RUN   TestRunInvalidInputs
+--- PASS: TestRunInvalidInputs (0.00s)
+PASS
+ok  	asset-index	(cached)
+go vet: OK
